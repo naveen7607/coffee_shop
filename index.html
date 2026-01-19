@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coffee Cart - Brew Bliss</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header class="header" id="home">
+    <nav class="navbar">
+      <div class="logo">Brew<span>Bliss</span></div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- Cart Icon -->
+      <div class="cart-icon" id="cartIcon">
+        🛒 <span id="cartCount">0</span>
+      </div>
+
+      <!-- Mobile menu button -->
+      <button class="menu-btn" id="menuBtn">☰</button>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Fresh Coffee, Cozy Vibes ☕</h1>
+        <p>Order your favorite coffee & snacks instantly with our cart system.</p>
+        <a href="#menu" class="btn">Explore Menu</a>
+      </div>
+    </section>
+  </header>
+
+  <!-- Cart Panel -->
+  <div class="cart-panel" id="cartPanel">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button class="close-cart" id="closeCartBtn">✖</button>
+    </div>
+
+    <div id="cartItems" class="cart-items"></div>
+
+    <div class="cart-footer">
+      <h3>Total: ₹<span id="cartTotal">0</span></h3>
+      <button class="btn" id="clearCartBtn">Clear Cart</button>
+      <button class="btn checkout-btn" id="checkoutBtn">Checkout</button>
+      <p id="checkoutMsg" class="checkout-msg"></p>
+    </div>
+  </div>
+
+  <!-- Menu Section -->
+  <section class="menu" id="menu">
+    <h2 class="section-title">Our Menu</h2>
+
+    <div class="menu-grid">
+
+      <div class="menu-card">
+        <h3>Espresso</h3>
+        <p>Strong, bold, and pure coffee shot.</p>
+        <div class="menu-row">
+          <span class="price">₹99</span>
+          <button class="btn add-cart" data-name="Espresso" data-price="99">Add</button>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <h3>Cappuccino</h3>
+        <p>Espresso + steamed milk + foam.</p>
+        <div class="menu-row">
+          <span class="price">₹149</span>
+          <button class="btn add-cart" data-name="Cappuccino" data-price="149">Add</button>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <h3>Latte</h3>
+        <p>Milky and smooth with a rich taste.</p>
+        <div class="menu-row">
+          <span class="price">₹169</span>
+          <button class="btn add-cart" data-name="Latte" data-price="169">Add</button>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <h3>Mocha</h3>
+        <p>Chocolate coffee with creamy texture.</p>
+        <div class="menu-row">
+          <span class="price">₹189</span>
+          <button class="btn add-cart" data-name="Mocha" data-price="189">Add</button>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <h3>Cold Coffee</h3>
+        <p>Chilled coffee with frothy cream.</p>
+        <div class="menu-row">
+          <span class="price">₹179</span>
+          <button class="btn add-cart" data-name="Cold Coffee" data-price="179">Add</button>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <h3>Brownie</h3>
+        <p>Warm brownie with chocolate flavor.</p>
+        <div class="menu-row">
+          <span class="price">₹129</span>
+          <button class="btn add-cart" data-name="Brownie" data-price="129">Add</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="about-content">
+      <h2 class="section-title">About Us</h2>
+      <p>
+        Brew Bliss is a cozy coffee shop where every cup is made with love.
+        Enjoy premium beans, fresh snacks and a warm café vibe.
+      </p>
+
+      <div class="about-features">
+        <div class="feature">
+          <h3>🌿 Fresh Beans</h3>
+          <p>High quality beans for best flavor.</p>
+        </div>
+        <div class="feature">
+          <h3>🥐 Fresh Snacks</h3>
+          <p>Baked goodies served daily.</p>
+        </div>
+        <div class="feature">
+          <h3>📶 Free WiFi</h3>
+          <p>Work or chill with fast internet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <h2 class="section-title">Contact Us</h2>
+
+    <div class="contact-box">
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" />
+        <input type="email" id="email" placeholder="Your Email" />
+        <textarea id="message" rows="5" placeholder="Your Message"></textarea>
+        <button type="submit" class="btn">Send Message</button>
+        <p class="form-msg" id="formMsg"></p>
+      </form>
+
+      <div class="contact-info">
+        <h3>📍 Location</h3>
+        <p>Hyderabad, India</p>
+        <h3>📞 Phone</h3>
+        <p>+91 98765 43210</p>
+        <h3>⏰ Timings</h3>
+        <p>Mon - Sun : 9 AM - 10 PM</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Brew Bliss Coffee. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
